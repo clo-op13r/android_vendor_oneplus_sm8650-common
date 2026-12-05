@@ -282,6 +282,11 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm8650-common/proprietary/vendor/lib64/MLPD_5.pickle:$(TARGET_COPY_OUT_VENDOR)/lib64/MLPD_5.pickle
 
 PRODUCT_PACKAGES += \
+    audio.primary.pineapple \
+    libagm \
+    libar-pal \
+    libaudio_log_utils \
+    vendor.qti.hardware.pal@1.0-impl \
     btaudio_offload_if \
     android.hardware.bluetooth.audio-impl-qti \
     android.hardware.bluetooth@1.0-impl-qti \
