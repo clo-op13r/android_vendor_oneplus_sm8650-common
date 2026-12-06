@@ -9619,46 +9619,6 @@ cc_prebuilt_binary {
 }
 
 sh_binary {
-    name: "init.crda",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.crda.sh",
-    filename: "init.crda.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-cliffs",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-cliffs.sh",
-    filename: "init.kernel.post_boot-cliffs.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-cliffs_2_2_1",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-cliffs_2_2_1.sh",
-    filename: "init.kernel.post_boot-cliffs_2_2_1.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-cliffs_2_3_0",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-cliffs_2_3_0.sh",
-    filename: "init.kernel.post_boot-cliffs_2_3_0.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-cliffs_3_3_1",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-cliffs_3_3_1.sh",
-    filename: "init.kernel.post_boot-cliffs_3_3_1.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.kernel.post_boot-memory",
     owner: "oneplus",
     src: "proprietary/vendor/bin/init.kernel.post_boot-memory.sh",
@@ -9683,14 +9643,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.mdm",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.mdm.sh",
-    filename: "init.mdm.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qcom.class_core",
     owner: "oneplus",
     src: "proprietary/vendor/bin/init.qcom.class_core.sh",
@@ -9711,14 +9663,6 @@ sh_binary {
     owner: "oneplus",
     src: "proprietary/vendor/bin/init.qcom.efs.sync.sh",
     filename: "init.qcom.efs.sync.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qcom.sdio",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.qcom.sdio.sh",
-    filename: "init.qcom.sdio.sh",
     soc_specific: true,
 }
 
@@ -10404,34 +10348,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "ssr_diag",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/ssr_diag",
-            ],
-            shared_libs: [
-                "libdiag",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "ssr_setup",
     owner: "oneplus",
     target: {
@@ -10444,35 +10360,6 @@ cc_prebuilt_binary {
                 "libutils",
                 "libmdmdetect",
                 "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "subsystem_ramdump",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/subsystem_ramdump",
-            ],
-            shared_libs: [
-                "libmdmdetect",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libolc_vnd",
                 "libc++",
                 "libc",
                 "libm",
@@ -10902,66 +10789,11 @@ cc_prebuilt_binary {
     device_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "wlschgd",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/hw/wlschgd",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libc",
-                "libbase",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    device_specific: true,
-}
-
 sh_binary {
     name: "init.oplus.wifi",
     owner: "oneplus",
     src: "proprietary/odm/bin/init.oplus.wifi.sh",
     filename: "init.oplus.wifi.sh",
-    device_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "oldc_vnd",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/oldc_vnd",
-            ],
-            shared_libs: [
-                "libolc_vnd",
-                "libutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
     device_specific: true,
 }
 
