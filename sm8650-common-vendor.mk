@@ -379,7 +379,6 @@ PRODUCT_PACKAGES += \
     libqcodec2_filterbase \
     libqcodec2_hooks \
     libqcodec2_imgtxrfilter \
-    libqcodec2_mockfilter \
     libqcodec2_platform \
     libqcodec2_streaminteg_filter \
     libqcodec2_utils \
@@ -539,7 +538,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qesdhalaidl-V2-ndk \
     vendor.qti.qesdsys-V3-ndk \
     vendor.qti.qesdsys-V4-ndk \
-    vendor.qti.voiceprint@1.0 \
     vendor_lib_rfsa_adsp_chre_qsh_shim_so \
     vendor_lib_rfsa_adsp_libDspIOProxy_skel_so \
     vendor_lib_rfsa_adsp_libadsp_jpege_skel_so \
