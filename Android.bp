@@ -200,39 +200,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.dsi.ant@1.0-impl",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/com.dsi.ant@1.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "com.dsi.ant@1.0",
-                "android.hardware.bluetooth@1.0",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libqtigatekeeper",
     owner: "oneplus",
     strip: {
@@ -2105,32 +2072,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libVoiceSdk",
                 "libtensorflowlite_c_vendor",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libloadalgo_stub",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libloadalgo_stub.so",
-            ],
-            shared_libs: [
-                "libcdsprpc",
-                "libvmmem",
                 "libc++",
                 "libc",
                 "libm",
@@ -6727,26 +6668,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libbitml_nsp_73nb_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libbitml_nsp_73nb_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libbitml_nsp_75na_skel",
     owner: "oneplus",
     strip: {
@@ -8298,24 +8219,6 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libdsp_streamer_qvrcam_receiver_so",
-    filename: "libdsp_streamer_qvrcam_receiver.so",
-    owner: "oneplus",
-    src: "proprietary/vendor/lib/rfsa/adsp/libdsp_streamer_qvrcam_receiver.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libeye_tracking_dsp_sample_skel_so",
-    filename: "libeye_tracking_dsp_sample_skel.so",
-    owner: "oneplus",
-    src: "proprietary/vendor/lib/rfsa/adsp/libeye_tracking_dsp_sample_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libhalide_hexagon_remote_skel_so",
     filename: "libhalide_hexagon_remote_skel.so",
     owner: "oneplus",
@@ -8338,42 +8241,6 @@ prebuilt_rfsa {
     filename: "libmlawbpostproc_dsp_skel.so",
     owner: "oneplus",
     src: "proprietary/vendor/lib/rfsa/adsp/libmlawbpostproc_dsp_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libqvr_3dof_tracker_skel_so",
-    filename: "libqvr_3dof_tracker_skel.so",
-    owner: "oneplus",
-    src: "proprietary/vendor/lib/rfsa/adsp/libqvr_3dof_tracker_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libqvr_cam_dsp_driver_skel_so",
-    filename: "libqvr_cam_dsp_driver_skel.so",
-    owner: "oneplus",
-    src: "proprietary/vendor/lib/rfsa/adsp/libqvr_cam_dsp_driver_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libqvr_dsp_driver_skel_so",
-    filename: "libqvr_dsp_driver_skel.so",
-    owner: "oneplus",
-    src: "proprietary/vendor/lib/rfsa/adsp/libqvr_dsp_driver_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libtracker_6dof_skel_8450_so",
-    filename: "libtracker_6dof_skel_8450.so",
-    owner: "oneplus",
-    src: "proprietary/vendor/lib/rfsa/adsp/libtracker_6dof_skel_8450.so",
     relative_install_path: "adsp",
     soc_specific: true,
 }
@@ -9043,39 +8910,6 @@ prebuilt_etc_xml {
 }
 
 cc_prebuilt_binary {
-    name: "KmInstallKeybox",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/KmInstallKeybox",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libcrypto",
-                "libkeymasterprovision",
-                "libqmi_cci",
-                "libqmi_common_so",
-                "libkeymasterutils",
-                "libkeymasterdeviceutils",
-                "libqtikeymaster4",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "adsprpcd",
     owner: "oneplus",
     target: {
@@ -9732,37 +9566,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "loadalgo",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/loadalgo",
-            ],
-            shared_libs: [
-                "libutils",
-                "libdmabufheap",
-                "libloadalgo_stub",
-                "liblog",
-                "libvmmem",
-                "libminksocket_vendor",
-                "libQSEEComAPI",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "pd-mapper",
     owner: "oneplus",
     target: {
@@ -9959,56 +9762,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qrtr-cfg",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qrtr-cfg",
-            ],
-            shared_libs: [
-                "libqrtr",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "qrtr-lookup",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qrtr-lookup",
-            ],
-            shared_libs: [
-                "libqrtr",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "qrtr-ns",
     owner: "oneplus",
     target: {
@@ -10118,34 +9871,6 @@ cc_prebuilt_binary {
                 "libjsoncpp",
                 "libavservices_minijail",
                 "libsnsutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "qsap_voiceui",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qsap_voiceui",
-            ],
-            shared_libs: [
-                "libvui_dmgr",
-                "liblog",
-                "libutils",
-                "libavservices_minijail",
                 "libc++",
                 "libc",
                 "libm",
@@ -20292,22 +20017,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "qtigetprop",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/qtigetprop",
-    filename: "qtigetprop",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "qtisetprop",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/qtisetprop",
-    filename: "qtisetprop",
     soc_specific: true,
 }
 
