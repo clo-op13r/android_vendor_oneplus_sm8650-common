@@ -587,6 +587,7 @@ PRODUCT_PACKAGES += \
     manifest_oplusSensor_aidl.xml \
     manifest_oplus_charger_aidl.xml \
     manifest_touch_aidl.xml \
+    KmInstallKeybox \
     adsprpcd \
     cdsprpcd \
     dspservice \
