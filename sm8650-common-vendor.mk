@@ -154,37 +154,11 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/lanai_vertigo_ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/lanai_vertigo_ak991x_0.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/lanai_vertigo_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/lanai_vertigo_lsm6dsv_0.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/lanai_vertigo_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/lanai_vertigo_lsm6dsv_1.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_bu52053nvx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_bu52053nvx_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_default_sensors.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_dynamic_sensors.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_dynamic_sensors_template.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_dynamic_sensors_template.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_fcal_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_fcal_mmc56x3x_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_irq.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_irq.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_lps22df_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_lps22df_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_lsm6dso_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_lsm6dso_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_lsm6dso_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_lsm6dso_1.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_mmc56x3x_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_mtp_lsm6dso_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_mtp_lsm6dso_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_mtp_lsm6dso_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_mtp_lsm6dso_1.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_mtp_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_mtp_mmc56x3x_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_power_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_qrd_lsm6dso_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_qrd_lsm6dso_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_qrd_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_qrd_mmc56x3x_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_qrd_tmd2755_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_qrd_tmd2755_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_qsh_ble_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_qsh_ble_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_sx932x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_sx932x_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_tmd2755_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_tmd2755_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_vertigo_lsm6dso_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_vertigo_lsm6dso_0.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_vertigo_lsm6dso_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_vertigo_lsm6dso_1.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/palawan_vertigo_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/palawan_vertigo_mmc56x3x_0.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_ble.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_ble.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_common.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_common.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx480_3.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx480_3.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx615_2_sm8635.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx615_2_sm8635.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx615_3.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx615_3.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx615_3_sm8635.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx615_3_sm8635.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx688_4.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx688_4.json \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx688_4_sm8635.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx688_4_sm8635.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx688_6.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx688_6.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx688_6_actuator.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx688_6_actuator.json \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx709_3.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx709_3.json \
@@ -668,12 +642,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm8650-common/proprietary/odm/etc/plugin_config.xml:$(TARGET_COPY_OUT_ODM)/etc/plugin_config.xml \
     vendor/oneplus/sm8650-common/proprietary/odm/etc/sap.conf:$(TARGET_COPY_OUT_ODM)/etc/sap.conf \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/O_STX_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/O_STX_platform_license.pfm \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/O_TDD-Bypass_SM7675_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/O_TDD-Bypass_SM7675_platform_license.pfm \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/O_TDD-Bypass_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/O_TDD-Bypass_platform_license.pfm \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/SDA_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/SDA_platform_license.pfm \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/SNS_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/SNS_platform_license.pfm \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/SNS_platform_license_for_SM7675.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/SNS_platform_license_for_SM7675.pfm \
-    vendor/oneplus/sm8650-common/proprietary/vendor/etc/SNS_trial_no_secure_license_for_SM8635.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/SNS_trial_no_secure_license_for_SM8635.pfm \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/apdr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/apdr.conf \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/batching.conf:$(TARGET_COPY_OUT_VENDOR)/etc/batching.conf \
     vendor/oneplus/sm8650-common/proprietary/vendor/etc/chre/preloaded_nanoapps.json:$(TARGET_COPY_OUT_VENDOR)/etc/chre/preloaded_nanoapps.json \
