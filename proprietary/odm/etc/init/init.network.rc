@@ -19,10 +19,6 @@ on boot
     #liuhaituo@MULTIMEDIA.AUDIODRIVER.HAL, increase buffer_size from 1M to 32M
     write /sys/bus/coresight/devices/coresight-tmc-etr/buffer_size 0x2000000
     write /sys/bus/coresight/devices/coresight-tmc-etr1/buffer_size 0x2000000
-    #disable ftrace
-    write /sys/kernel/tracing/instances/usb/tracing_on 0
-    write /sys/kernel/debug/tracing/tracing_on 0
-    write /sys/kernel/debug/tracing/events/enable 0
 #endif /* OPLUS_QDSS_DIAG */
 
 #ifdef OPLUS_FEATURE_DEVICE_LOG
@@ -59,7 +55,6 @@ service oplus_diag_mdlog_nrt /system/vendor/bin/diag_mdlog -c -b -u -o /data/ven
 
 #ifdef OPLUS_FEATURE_MODEM_MINIDUMP
 on boot
-    write /proc/sys/fs/suid_dumpable 1
     setprop persist.vendor.radio.force_on_dc true
     chmod 0664 /dev/mdmreason
     chown system system /dev/mdmreason

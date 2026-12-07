@@ -31,32 +31,6 @@ service wifiserver /odm/bin/init.oplus.wifi.sh
     oneshot
 #endif /* OPLUS_FEATURE_WIFI_BDF */
 
-#ifdef OPLUS_FEATURE_DUMP_NETCFG
-#SuPei@CONNECTIVITY.WIFI.NETWORK.100259, 2020/09/20, add for dumping qcom netcfg
-on property:persist.sys.assert.panic=true
-    stop oplus_dump_netcfg
-
-on property:persist.sys.assert.panic=false
-    start oplus_dump_netcfg
-
-service oplus_dump_netcfg /system_ext/bin/oplus_dump_netcfg
-    class main
-    user shell
-    group system net_raw net_admin readproc input inet
-    capabilities NET_ADMIN NET_RAW
-    oneshot
-#endif  /* OPLUS_FEATURE_DUMP_NETCFG */
-
-#ifdef OPLUS_FEATURE_WIFI_FTM
-#Tao.Hui@CONNECTIVITY.WIFI.BASIC.HARDWARE.1065227, 2020/08/31
-#Add for : Wifi BDF version
-service WifibdfVersion /odm/bin/vendor.autochmod.sh "WifibdfVersion"
-    class late_start
-    user root
-    group root
-    oneshot
-#endif /* OPLUS_FEATURE_WIFI_FTM */
-
 #ifdef OPLUS_FEATURE_WIFI_SAR
 #Lei.Zhang@CONNECTIVITY.WIFI.HARDWARE.SAR.1785313, 2021/06/07
 #Modify for Android S compatible
