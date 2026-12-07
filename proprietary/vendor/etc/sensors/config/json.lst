@@ -5,7 +5,6 @@ lanai_irq.json
 lanai_power_0.json
 qsh_camera_common.json
 qsh_camera_imx688_4.json
-qsh_camera_imx688_4_sm8635.json
 qsh_camera_imx688_6.json
 qsh_camera_imx688_6_actuator.json
 qsh_camera_imx709_3.json
@@ -14,14 +13,6 @@ qsh_camera_imx615_3.json
 qsh_camera_s5k3p9_3.json
 qsh_camera_s5k3p9_2.json
 qsh_camera_imx480_3.json
-qsh_camera_imx615_3_sm8635.json
-qsh_camera_imx615_2_sm8635.json
-palawan_power_0.json
-palawan_dynamic_sensors_template.json
-palawan_qsh_ble_0.json
-palawan_irq.json
-palawan_dynamic_sensors.json
-palawan_default_sensors.json
 sns_amd.json
 sns_amd_sw_disabled.json
 sns_amd_sw_enabled.json

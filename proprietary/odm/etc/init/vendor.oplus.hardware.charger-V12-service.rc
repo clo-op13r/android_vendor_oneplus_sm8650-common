@@ -4,12 +4,6 @@ service oplus_charger_hal_service /odm/bin/hw/vendor.oplus.hardware.charger-V12-
     user system
     group system
 
-service wlschgd /odm/bin/hw/wlschgd
-    class main
-    user system
-    group root system
-    oneshot
-
 on early-boot
     chown system system /sys/class/oplus_chg/battery/bs_blind_cfg
     chmod 0664 /sys/class/oplus_chg/common/track_hidl
@@ -32,17 +26,11 @@ on init
 
 on boot
     chown system system /sys/class/oplus_chg/battery/bs_blind_cfg
-    chown system system /dev/wls_dev
-    chmod 0660 /dev/wls_dev
     chown system system /sys/class/oplus_ocpb/oplus_ocpb/patch_load
     chown system system /sys/class/oplus_ocpb/oplus_ocpb/trigger
     chown system system /sys/class/oplus_ocpb/oplus_ocpb/ready
-    start wlschgd
 
 on charger
-    chown system system /dev/wls_dev
-    chmod 0660 /dev/wls_dev
-    start wlschgd
 
 
 service gauged /odm/bin/hw/gauged
