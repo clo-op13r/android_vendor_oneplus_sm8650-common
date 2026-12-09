@@ -31,27 +31,6 @@ on post-fs-data
     mkdir /data/vendor/oplus/log/device_log/config 0777 system system
     mkdir /data/vendor/oplus/log/device_log/diag_logs 0777 system system
 
-service oplus_diag_mdlog_start /system/vendor/bin/diag_mdlog -c -u -q 0x2006 -j 1 -o /data/vendor/oplus/log/device_log/diag_logs
-    class late_start
-    user system
-    group system oem_2901 oem_2902 sdcard_rw sdcard_r media_rw
-    disabled
-    oneshot
-
-service oplus_diag_mdlog_stop /system/vendor/bin/diag_mdlog -k
-    class late_start
-    user system
-    group system oem_2901 oem_2902 sdcard_rw sdcard_r media_rw
-    disabled
-    oneshot
-
-service oplus_diag_mdlog_nrt /system/vendor/bin/diag_mdlog -c -b -u -o /data/vendor/oplus/log/device_log/diag_logs
-    class late_start
-    user system
-    group system oem_2901 oem_2902 sdcard_rw sdcard_r media_rw
-    disabled
-    oneshot
-
 
 #ifdef OPLUS_FEATURE_MODEM_MINIDUMP
 on boot

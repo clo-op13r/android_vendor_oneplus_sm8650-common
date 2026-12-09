@@ -168,12 +168,6 @@ on property:sys.boot_completed=1
     chmod 0600 /dev/oplus_batt_2_fg
     chown system system /sys/class/oplus_chg/battery/bs_blind_cfg
 
-service ufcsd /odm/bin/hw/ufcsd
-    class main
-    user system
-    group root system
-    oneshot
-
 on boot
     chown system system /dev/ufcs_dev
     chown system system /sys/class/oplus_chg/common/chg_up_limit
@@ -189,7 +183,6 @@ on boot
     chown system system /sys/class/oplus_chg/battery/battery_used_flag
     chown system system /sys/class/oplus_chg/battery/dual_cells_batt_health
     chown system system /sys/class/oplus_chg/battery/cell_balance_mode
-    start ufcsd
     chown system system /sys/class/power_supply/battery/current_now
     chmod 0664 /sys/class/power_supply/battery/current_now
     chmod 0664 /sys/class/oplus_chg/common/track_hidl
@@ -212,7 +205,6 @@ on charger
     chown system system /sys/class/oplus_chg/battery/historic_soh_date
     chown system system /sys/class/oplus_chg/battery/dual_cells_batt_health
     chown system system /sys/class/oplus_chg/battery/cell_balance_mode
-    start ufcsd
     chown system system /sys/class/power_supply/battery/current_now
     chmod 0664 /sys/class/power_supply/battery/current_now
     chmod 0664 /sys/class/oplus_chg/common/track_hidl
