@@ -127,8 +127,6 @@ on post-fs-data
     chmod 666 /sys/kernel/tof_control/stop_data
     chown system system /sys/kernel/ois_control/dump_registers
     chmod 666 /sys/kernel/ois_control/dump_registers
-#jay.huang@imaging 2021/8/02 enable camera kernel trace
-    write /sys/kernel/tracing/events/camera/cam_tracing_mark_write/enable 0
 
 ##ifdef 
 #wenjie.Liu@CN.NFC.Basic.Felica.1334855,add for: Felica Nvram store in opporeserve
