@@ -6,11 +6,12 @@ soong_namespace {
     imports: [
         "device/oneplus/sm8650-common",
         "hardware/oplus",
+        "hardware/qcom-caf/sm8650",
         "vendor/qcom/common/system/av",
         "vendor/qcom/common/system/display",
         "vendor/qcom/common/system/perf",
-        "vendor/qcom/common/vendor/perf",
-        "vendor/qcom/common/vendor/adreno/u",
+        "vendor/qcom/common/vendor/perf-legacy",
+        "vendor/qcom/common/vendor/adreno-u",
     ],
 }
 
@@ -9401,7 +9402,6 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libpsi",
                 "libpasrutils",
-                "vendor.qti.memory.pasrmanager-V1-ndk",
                 "vendor.qti.memory.pasrmanager@1.0",
                 "vendor.qti.memory.pasrmanager@1.1",
                 "android.hidl.allocator@1.0",
@@ -9421,6 +9421,7 @@ cc_prebuilt_binary {
     prefer: true,
     relative_install_path: "hw",
     soc_specific: true,
+    check_elf_files: false,
 }
 
 sh_binary {
@@ -9805,7 +9806,6 @@ cc_prebuilt_binary {
                 "liblog",
                 "libqesdk2_0",
                 "libjsoncpp",
-                "libqti-perfd-client",
                 "libavservices_minijail",
                 "libc++",
                 "libc",
@@ -9820,6 +9820,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
