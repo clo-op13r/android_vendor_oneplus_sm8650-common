@@ -20664,3 +20664,393 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+cc_prebuilt_library_shared {
+	name: "eglSubDriverAndroid",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/eglSubDriverAndroid.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libEGL_adreno",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/libEGL_adreno.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libGLESv1_CM_adreno",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/libGLESv1_CM_adreno.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libGLESv2_adreno",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/libGLESv2_adreno.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libVkLayer_ADRENO_qprofiler",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libq3dtools_adreno",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/libq3dtools_adreno.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libq3dtools_esx",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/egl/libq3dtools_esx.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "egl",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "vulkan.adreno",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/hw/vulkan.adreno.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	relative_install_path: "hw",
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libCB",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libCB.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libOpenCL",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libOpenCL.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libadreno_app_profiles",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libadreno_app_profiles.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libadreno_utils",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libadreno_utils.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libgpudataproducer",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libgpudataproducer.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libgsl",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libgsl.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libkcl",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libkcl.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libkernelmanager",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libkernelmanager.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libllvm-glnext",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libllvm-glnext.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libllvm-qcom",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libllvm-qcom.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libllvm-qgl",
+	owner: "qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: [
+				"proprietary/vendor/lib64/libllvm-qgl.so",
+			],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+install_symlink {
+	name: "libEGL_adreno_libEGL_adreno_symlink64",
+	soc_specific: true,
+	installed_location: "lib64/libEGL_adreno.so",
+	symlink_target: "/vendor/lib64/egl/libEGL_adreno.so",
+}
+
+install_symlink {
+	name: "libGLESv2_adreno_libGLESv2_adreno_symlink64",
+	soc_specific: true,
+	installed_location: "lib64/libGLESv2_adreno.so",
+	symlink_target: "/vendor/lib64/egl/libGLESv2_adreno.so",
+}
+
+install_symlink {
+	name: "libq3dtools_adreno_libq3dtools_adreno_symlink64",
+	soc_specific: true,
+	installed_location: "lib64/libq3dtools_adreno.so",
+	symlink_target: "/vendor/lib64/egl/libq3dtools_adreno.so",
+}
