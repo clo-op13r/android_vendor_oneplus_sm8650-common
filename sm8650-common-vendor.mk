@@ -6,6 +6,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/oneplus/sm8650-common
 
 PRODUCT_COPY_FILES += \
+    vendor/oneplus/sm8650-common/proprietary/vendor/etc/sysconfig/cacert-oem-defined-uids.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/cacert-oem-defined-uids.xml \
     vendor/oneplus/sm8650-common/proprietary/odm/etc/charge.cfg:$(TARGET_COPY_OUT_ODM)/etc/charge.cfg \
     vendor/oneplus/sm8650-common/proprietary/odm/etc/horae/horae_target.conf:$(TARGET_COPY_OUT_ODM)/etc/horae/horae_target.conf \
     vendor/oneplus/sm8650-common/proprietary/odm/etc/init/hw/init.oplus.wifi.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.wifi.rc \
@@ -241,8 +242,6 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@aidl-service-qti \
     audio.bluetooth_qti.default \
     libqtigatekeeper \
-    vendor.qti.hardware.bluetooth_audio@2.0-impl \
-    vendor.qti.hardware.bluetooth_audio@2.1-impl \
     vendor.qti.hardware.bttpi-impl \
     vendor.qti.hardware.capabilityconfigstore@1.0-impl \
     vendor.qti.hardware.qseecom@1.0-impl \
@@ -774,6 +773,8 @@ PRODUCT_PACKAGES += \
     libWlanServiceJni \
     libbatching \
     libcacertclient \
+    vendor.qti.hardware.cacertaidlservice-V1-ndk_vendor \
+    cacert-saidl.xml \
     libcdfw \
     libcdfw_remote_api \
     libcne \
@@ -910,7 +911,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.slm@1.0_vendor \
     vendor.qti.gnss-V6-ndk \
     vendor.qti.gnss-service \
-    vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk_vendor \
     vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk_vendor \
     vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk_vendor \
